@@ -1,0 +1,15 @@
+{
+  "step": 0,
+  "locations": ["citadel", "port", "crypt"],
+  "characters": {
+    "aldric": { "status": "alive", "location": "citadel" },
+    "mira": { "status": "alive", "location": "port" }
+  },
+  "items": {
+    "seal": { "owner": "aldric", "location": null }
+  },
+  "relations": [
+    { "pair": ["aldric", "mira"], "status": "allied" }
+  ],
+  "history": []
+}
