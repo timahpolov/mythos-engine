@@ -1,15 +1,16 @@
-# Mythos Engine
+# llm-state-guard
 
-A generative narrative and world-building engine powered by LLMs.
+State transition checks, rollback on invalid updates, and `pytest` tests for LLM-driven flows.
 
-## Overview
-Mythos Engine uses a structured knowledge base (`knowledge_base.json`) to maintain world consistency, lore, and character rules while dynamically generating interactive stories.
+## Files
+- `world_state.py` — state update and rollback logic
+- `test_world_state.py` — unit tests (`pytest`)
+- `run_eval.py` — scenario evaluation runner
+- `citadel_demo.json` — sample scenario data
+- `requirements.txt` — dependencies
 
-## Project Structure
-* `app.py` — main application logic and engine core.
-* `knowledge_base.json` — structured lore, locations, and world-building rules.
-
-## Roadmap
-* [x] Core architecture and knowledge base setup
-* [ ] LLM API integration for dynamic narrative generation
-* [ ] Interactive user interface
+## Run tests
+```bash
+python -m pip install -r requirements.txt
+python -m pytest -v
+```
