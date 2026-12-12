@@ -25,11 +25,11 @@
     "category": "faction",
     "tags": ["империя", "бюрократия", "упадок", "налоги", "контроль"],
     "tags_en": ["empire", "bureaucracy", "decline", "taxes", "control"],
-    "concept": "Неповоротливая бюрократическая имерия на грани распада" ,
+    "concept": "Неповоротливая бюрократическая империя на грани распада" ,
     "concept_en": "Bloated Bureaucratic Empire on the Brink of Collapse",
     "root": "Поздняя Римская империя и династия Цин (раздутый госаппарат , коррупция наместников , неспособность быстро реагировать на кризисы на границах)",
     "root_en": "Late Roman Empire and Qing Dynasty (bloated state apparatus , corrupt governors , inability to respond quickly to border crises)",
-    "adaptation": "Галактическая Империя из <<Основания>> Азимова и Империум Человечества из Warhammer 40,000",
+    "adaptation": "Галактическая Империя из «Основания» Азимова и Империум Человечества из Warhammer 40,000", 
     "adaptation_en": "Galactic Empire from Asimov's Foundation and the Imperium of Man from Warhammer 40,000",
     "mechanics": "Центр требует всё больше ресурсов от провинций , но даёт взамен всё меньше защиты, провоцируя сепаратизм.",
     "mechanics_en": "The core demands ever-increasing resources from provinces while offering less protection in return, fueling separatism."
